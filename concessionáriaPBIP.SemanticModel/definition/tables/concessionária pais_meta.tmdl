@@ -1,0 +1,41 @@
+table 'concessionária pais_meta'
+	lineageTag: 12e91f76-f536-4473-973a-2b35daa729e5
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 1255fa30-af15-4bd7-a536-5b85192210c7
+		summarizeBy: none
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column pais
+		dataType: string
+		lineageTag: 2441427b-528c-4907-9aa0-d03cd6c3ea2b
+		summarizeBy: none
+		sourceColumn: pais
+
+		annotation SummarizationSetBy = Automatic
+
+	column meta
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: a2e706cb-8d71-4d4d-b5d4-12c11b0556e0
+		summarizeBy: none
+		sourceColumn: meta
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-US"}
+
+	partition 'concessionária pais_meta' = m
+		mode: import
+		source =
+				let
+				    Fonte = MySQL.Database("localhost", "concessionária", [ReturnSingleDatabase=true]),
+				    concessionária_pais_meta = Fonte{[Schema="concessionária",Item="pais_meta"]}[Data],
+				    #"Colunas Renomeadas" = Table.RenameColumns(concessionária_pais_meta,{{"pais_meta", "ID"}})
+				in
+				    #"Colunas Renomeadas"
+

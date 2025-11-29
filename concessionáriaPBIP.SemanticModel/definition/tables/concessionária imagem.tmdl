@@ -1,0 +1,42 @@
+table 'concessionária imagem'
+	lineageTag: eed0ff74-d492-4782-8899-76581c423a25
+
+	column id_imagem
+		dataType: int64
+		formatString: 0
+		lineageTag: 52c1d998-5eaf-455b-8ec1-c6115e107533
+		summarizeBy: sum
+		sourceColumn: id_imagem
+
+		annotation SummarizationSetBy = Automatic
+
+	column marca
+		dataType: string
+		lineageTag: 6aed0a15-c790-489f-8af5-d5c99fa10d62
+		summarizeBy: none
+		sourceColumn: marca
+
+		annotation SummarizationSetBy = Automatic
+
+	column URL
+		dataType: string
+		lineageTag: 29f1e49e-c13d-4247-9d1d-28056d9ce7f1
+		dataCategory: ImageUrl
+		summarizeBy: none
+		sourceColumn: URL
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'concessionária imagem' = m
+		mode: import
+		source =
+				let
+				    Fonte = MySQL.Database("localhost", "concessionária", [ReturnSingleDatabase=true]),
+				    concessionária_imagem = Fonte{[Schema="concessionária",Item="imagem"]}[Data]
+				in
+				    concessionária_imagem
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

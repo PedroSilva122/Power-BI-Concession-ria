@@ -1,0 +1,2443 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "concessionária_carro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária carros"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "concessionária carro": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_carro.id_carro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária carros",
+			          "ConceptualProperty": "id_carros"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id carro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_carros": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification carro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity carro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier carro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential carro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_carro.marca": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária carros",
+			          "ConceptualProperty": "marca"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "marca": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_carro.pais_origem": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária carros",
+			          "ConceptualProperty": "pais_origem"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pais origem": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pais_origem": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_carro.modelo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária carros",
+			          "ConceptualProperty": "modelo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "modelo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_carro.ano_producao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária carros",
+			          "ConceptualProperty": "ano_producao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano producao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ano_producao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_carro.cilindrada": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária carros",
+			          "ConceptualProperty": "cilindrada"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cilindrada": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_carro.combustivel": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária carros",
+			          "ConceptualProperty": "combustivel"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "combustivel": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_imagem": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária imagem"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "concessionária imagem": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_imagem.id_imagem": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária imagem",
+			          "ConceptualProperty": "id_imagem"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id imagem": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_imagem": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification imagem": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity imagem": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier imagem": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential imagem": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_imagem.marca": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária imagem",
+			          "ConceptualProperty": "marca"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "marca": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_imagem.url": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária imagem",
+			          "ConceptualProperty": "URL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "url": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "website": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "site": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "web address": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.571
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_loja": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária lojas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "concessionária loja": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_loja.id_loja": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária lojas",
+			          "ConceptualProperty": "id_loja"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id loja": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_loja": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "loja": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification loja": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity loja": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier loja": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential loja": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_loja.id_carro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária lojas",
+			          "ConceptualProperty": "id_carros"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "id carro": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_carros": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification carro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity carro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier carro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential carro": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_loja.modelo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária lojas",
+			          "ConceptualProperty": "modelo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "modelo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_loja.valor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária lojas",
+			          "ConceptualProperty": "valor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "courage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bravery": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "heroism": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "fearlessness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "boldness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "gallantry": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "lionheartedness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pluck": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "spirit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "nerve": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_loja.pais_venda": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária lojas",
+			          "ConceptualProperty": "pais_venda"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pais venda": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pais_venda": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.column": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medidas",
+			          "ConceptualProperty": "Column"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "column": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pilaster": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pillar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "post": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "support": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "stake": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "pole": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "buttress": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "underpinning": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "contribution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "medida.total_de_meta_pais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medidas",
+			          "ConceptualProperty": "Total de pais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total de meta_pais": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate de meta_pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall de meta_pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "medida.de_total_por_meta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medidas",
+			          "ConceptualProperty": "%  de total por meta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "%  de total por meta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "% de total por meta": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "percentage de total por meta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.624
+			          }
+			        },
+			        {
+			          "pct de total por meta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "% de aggregate por meta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "% de overall por meta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "Ganho ou perda": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.media_de_meta_marca": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medidas",
+			          "ConceptualProperty": "Media de meta_marca"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "media de meta_marca": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.total_de_valor_por_meta_marca": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medidas",
+			          "ConceptualProperty": "% total de valor por meta_marca"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% total de valor por meta_marca": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.media_de_pais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medidas",
+			          "ConceptualProperty": "media_de_pais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "media de pais": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "media_de_pais": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "medida.cores": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "medidas",
+			          "ConceptualProperty": "Cores"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cores": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hub": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "nucleus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "mainstay": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "bas": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "crux": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "cruces": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "meat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "substance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "midpoint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "center": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_pais_meta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária pais_meta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "concessionária pais_meta": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_pais_meta.ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária pais_meta",
+			          "ConceptualProperty": "ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "NameType": "Identifier"
+			    },
+			    "concessionária_pais_meta.pais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária pais_meta",
+			          "ConceptualProperty": "pais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pais": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_pais_meta.meta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária pais_meta",
+			          "ConceptualProperty": "meta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "meta": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_marca_meta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária marca_meta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "concessionária marca_meta": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_marca_meta.ID_marca_meta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária marca_meta",
+			          "ConceptualProperty": "ID_marca_meta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID marca meta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_marca_meta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification marca meta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identity marca meta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identifier marca meta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "credential marca meta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_marca_meta.marca": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária marca_meta",
+			          "ConceptualProperty": "marca"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "marca": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "concessionária_marca_meta.meta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "concessionária marca_meta",
+			          "ConceptualProperty": "meta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "meta": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "concessionária_pais_meta_is_named_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária pais_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_pais_meta": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta"
+			          }
+			        },
+			        "concessionária_pais_meta.ID": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta.ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "concessionária_pais_meta"
+			            },
+			            "Name": {
+			              "Role": "concessionária_pais_meta.ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ID_are_names_IDs_of_concessionária_pais_metas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_pais_meta"
+			            },
+			            "Object": {
+			              "Role": "concessionária_pais_meta.ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_pais_metas_have_ID"
+			        }
+			      ]
+			    },
+			    "concessionária_loja_is_expensive": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária lojas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        },
+			        "concessionária_loja.valor": {
+			          "Target": {
+			            "Entity": "concessionária_loja.valor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "concessionária_loja.valor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "valor_indicates_how_expensive_concessionária_loja_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "concessionária_loja.valor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have_valor"
+			        }
+			      ]
+			    },
+			    "concessionária_pais_meta_is_expensive": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária pais_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_pais_meta": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta"
+			          }
+			        },
+			        "concessionária_pais_meta.meta": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta.meta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "concessionária_pais_meta"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "concessionária_pais_meta.meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "meta_indicates_how_expensive_concessionária_pais_metas_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_pais_meta"
+			            },
+			            "Object": {
+			              "Role": "concessionária_pais_meta.meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_pais_metas_have_meta"
+			        }
+			      ]
+			    },
+			    "concessionária_marca_meta_is_expensive": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária marca_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_marca_meta": {
+			          "Target": {
+			            "Entity": "concessionária_marca_meta"
+			          }
+			        },
+			        "concessionária_marca_meta.meta": {
+			          "Target": {
+			            "Entity": "concessionária_marca_meta.meta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "concessionária_marca_meta"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "concessionária_marca_meta.meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "meta_indicates_how_expensive_concessionária_marca_metas_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_marca_meta"
+			            },
+			            "Object": {
+			              "Role": "concessionária_marca_meta.meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_marca_metas_have_meta"
+			        }
+			      ]
+			    },
+			    "concessionária_carro_has_pais_origem": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária carros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_carro": {
+			          "Target": {
+			            "Entity": "concessionária_carro"
+			          }
+			        },
+			        "concessionária_carro.pais_origem": {
+			          "Target": {
+			            "Entity": "concessionária_carro.pais_origem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_carro"
+			            },
+			            "Object": {
+			              "Role": "concessionária_carro.pais_origem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_carros_have_pais_origems"
+			        }
+			      ]
+			    },
+			    "concessionária_carro_has_modelo": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária carros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_carro": {
+			          "Target": {
+			            "Entity": "concessionária_carro"
+			          }
+			        },
+			        "concessionária_carro.modelo": {
+			          "Target": {
+			            "Entity": "concessionária_carro.modelo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_carro"
+			            },
+			            "Object": {
+			              "Role": "concessionária_carro.modelo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_carros_have_modelos"
+			        }
+			      ]
+			    },
+			    "concessionária_carro_has_ano_producao": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária carros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_carro": {
+			          "Target": {
+			            "Entity": "concessionária_carro"
+			          }
+			        },
+			        "concessionária_carro.ano_producao": {
+			          "Target": {
+			            "Entity": "concessionária_carro.ano_producao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_carro"
+			            },
+			            "Object": {
+			              "Role": "concessionária_carro.ano_producao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_carros_have_ano_producaos"
+			        }
+			      ]
+			    },
+			    "concessionária_carro_has_cilindrada": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária carros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_carro": {
+			          "Target": {
+			            "Entity": "concessionária_carro"
+			          }
+			        },
+			        "concessionária_carro.cilindrada": {
+			          "Target": {
+			            "Entity": "concessionária_carro.cilindrada"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_carro"
+			            },
+			            "Object": {
+			              "Role": "concessionária_carro.cilindrada"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_carros_have_cilindradas"
+			        }
+			      ]
+			    },
+			    "concessionária_carro_has_combustivel": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária carros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_carro": {
+			          "Target": {
+			            "Entity": "concessionária_carro"
+			          }
+			        },
+			        "concessionária_carro.combustivel": {
+			          "Target": {
+			            "Entity": "concessionária_carro.combustivel"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_carro"
+			            },
+			            "Object": {
+			              "Role": "concessionária_carro.combustivel"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_carros_have_combustivels"
+			        }
+			      ]
+			    },
+			    "concessionária_imagem_has_id_imagem": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária imagem"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_imagem": {
+			          "Target": {
+			            "Entity": "concessionária_imagem"
+			          }
+			        },
+			        "concessionária_imagem.id_imagem": {
+			          "Target": {
+			            "Entity": "concessionária_imagem.id_imagem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_imagem"
+			            },
+			            "Object": {
+			              "Role": "concessionária_imagem.id_imagem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_imagems_have_id_imagems"
+			        }
+			      ]
+			    },
+			    "concessionária_imagem_has_url": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária imagem"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_imagem": {
+			          "Target": {
+			            "Entity": "concessionária_imagem"
+			          }
+			        },
+			        "concessionária_imagem.url": {
+			          "Target": {
+			            "Entity": "concessionária_imagem.url"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_imagem"
+			            },
+			            "Object": {
+			              "Role": "concessionária_imagem.url"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_imagems_have_urls"
+			        }
+			      ]
+			    },
+			    "concessionária_loja_has_id_loja": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária lojas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        },
+			        "concessionária_loja.id_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja.id_loja"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "concessionária_loja.id_loja"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have_id_loja"
+			        }
+			      ]
+			    },
+			    "concessionária_loja_has_id_carro": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária lojas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        },
+			        "concessionária_loja.id_carro": {
+			          "Target": {
+			            "Entity": "concessionária_loja.id_carro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "concessionária_loja.id_carro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have_id_carros"
+			        }
+			      ]
+			    },
+			    "concessionária_loja_has_modelo": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária lojas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        },
+			        "concessionária_loja.modelo": {
+			          "Target": {
+			            "Entity": "concessionária_loja.modelo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "concessionária_loja.modelo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have_modelos"
+			        }
+			      ]
+			    },
+			    "medida_has_column": {
+			      "Binding": {
+			        "ConceptualEntity": "medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medida": {
+			          "Target": {
+			            "Entity": "medida"
+			          }
+			        },
+			        "medida.column": {
+			          "Target": {
+			            "Entity": "medida.column"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medida"
+			            },
+			            "Object": {
+			              "Role": "medida.column"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_have_columns"
+			        }
+			      ]
+			    },
+			    "concessionária_loja_has_medida_total_de_meta_pais": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária lojas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        },
+			        "medida.total_de_meta_pais": {
+			          "Target": {
+			            "Entity": "medida.total_de_meta_pais"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "medida.total_de_meta_pais"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have_total_de_meta_pais"
+			        }
+			      ]
+			    },
+			    "concessionária_loja_has_medida_de_total_por_meta": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária lojas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        },
+			        "medida.de_total_por_meta": {
+			          "Target": {
+			            "Entity": "medida.de_total_por_meta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "medida.de_total_por_meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have___de_total_por_meta"
+			        }
+			      ]
+			    },
+			    "concessionária_pais_meta_has_medida_de_total_por_meta": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária pais_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_pais_meta": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta"
+			          }
+			        },
+			        "medida.de_total_por_meta": {
+			          "Target": {
+			            "Entity": "medida.de_total_por_meta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_pais_meta"
+			            },
+			            "Object": {
+			              "Role": "medida.de_total_por_meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_pais_metas_have___de_total_por_meta"
+			        }
+			      ]
+			    },
+			    "concessionária_marca_meta_has_medida_media_de_meta_marca": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária marca_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_marca_meta": {
+			          "Target": {
+			            "Entity": "concessionária_marca_meta"
+			          }
+			        },
+			        "medida.media_de_meta_marca": {
+			          "Target": {
+			            "Entity": "medida.media_de_meta_marca"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_marca_meta"
+			            },
+			            "Object": {
+			              "Role": "medida.media_de_meta_marca"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_marca_metas_have_media_de_meta_marca"
+			        }
+			      ]
+			    },
+			    "concessionária_loja_has_medida_total_de_valor_por_meta_marca": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária lojas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        },
+			        "medida.total_de_valor_por_meta_marca": {
+			          "Target": {
+			            "Entity": "medida.total_de_valor_por_meta_marca"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "medida.total_de_valor_por_meta_marca"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have__total_de_valor_por_meta_marca"
+			        }
+			      ]
+			    },
+			    "concessionária_marca_meta_has_medida_total_de_valor_por_meta_marca": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária marca_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_marca_meta": {
+			          "Target": {
+			            "Entity": "concessionária_marca_meta"
+			          }
+			        },
+			        "medida.total_de_valor_por_meta_marca": {
+			          "Target": {
+			            "Entity": "medida.total_de_valor_por_meta_marca"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_marca_meta"
+			            },
+			            "Object": {
+			              "Role": "medida.total_de_valor_por_meta_marca"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_marca_metas_have__total_de_valor_por_meta_marca"
+			        }
+			      ]
+			    },
+			    "concessionária_pais_meta_has_medida_media_de_pais": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária pais_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_pais_meta": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta"
+			          }
+			        },
+			        "medida.media_de_pais": {
+			          "Target": {
+			            "Entity": "medida.media_de_pais"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_pais_meta"
+			            },
+			            "Object": {
+			              "Role": "medida.media_de_pais"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_pais_metas_have_media_de_pais"
+			        }
+			      ]
+			    },
+			    "concessionária_loja_has_medida_cores": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária lojas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        },
+			        "medida.cores": {
+			          "Target": {
+			            "Entity": "medida.cores"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "medida.cores"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have_cores"
+			        }
+			      ]
+			    },
+			    "concessionária_pais_meta_has_medida_cores": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária pais_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_pais_meta": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta"
+			          }
+			        },
+			        "medida.cores": {
+			          "Target": {
+			            "Entity": "medida.cores"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_pais_meta"
+			            },
+			            "Object": {
+			              "Role": "medida.cores"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_pais_metas_have_cores"
+			        }
+			      ]
+			    },
+			    "concessionária_pais_meta_has_pais": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária pais_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_pais_meta": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta"
+			          }
+			        },
+			        "concessionária_pais_meta.pais": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta.pais"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_pais_meta"
+			            },
+			            "Object": {
+			              "Role": "concessionária_pais_meta.pais"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_pais_metas_have_paises"
+			        }
+			      ]
+			    },
+			    "concessionária_marca_meta_has_ID_marca_meta": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária marca_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_marca_meta": {
+			          "Target": {
+			            "Entity": "concessionária_marca_meta"
+			          }
+			        },
+			        "concessionária_marca_meta.ID_marca_meta": {
+			          "Target": {
+			            "Entity": "concessionária_marca_meta.ID_marca_meta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_marca_meta"
+			            },
+			            "Object": {
+			              "Role": "concessionária_marca_meta.ID_marca_meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_marca_metas_have_ID_marca_meta"
+			        }
+			      ]
+			    },
+			    "concessionária_marca_meta_has_marca": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária marca_meta"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_marca_meta": {
+			          "Target": {
+			            "Entity": "concessionária_marca_meta"
+			          }
+			        },
+			        "concessionária_marca_meta.marca": {
+			          "Target": {
+			            "Entity": "concessionária_marca_meta.marca"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_marca_meta"
+			            },
+			            "Object": {
+			              "Role": "concessionária_marca_meta.marca"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_marca_metas_have_marcas"
+			        }
+			      ]
+			    },
+			    "concessionária_carro_has_concessionária_imagem": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária carros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_carro": {
+			          "Target": {
+			            "Entity": "concessionária_carro"
+			          }
+			        },
+			        "concessionária_imagem": {
+			          "Target": {
+			            "Entity": "concessionária_imagem"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_carro"
+			            },
+			            "Object": {
+			              "Role": "concessionária_imagem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_carros_have_concessionária_imagems"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_imagem"
+			            },
+			            "Object": {
+			              "Role": "concessionária_carro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_imagems_have_concessionária_carros"
+			        }
+			      ]
+			    },
+			    "concessionária_carro_has_concessionária_loja": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária carros"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_carro": {
+			          "Target": {
+			            "Entity": "concessionária_carro"
+			          }
+			        },
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_carro"
+			            },
+			            "Object": {
+			              "Role": "concessionária_loja"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_carros_have_concessionária_loja"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "concessionária_carro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have_concessionária_carros"
+			        }
+			      ]
+			    },
+			    "concessionária_imagem_has_concessionária_marca_meta": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária imagem"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_imagem": {
+			          "Target": {
+			            "Entity": "concessionária_imagem"
+			          }
+			        },
+			        "concessionária_marca_meta": {
+			          "Target": {
+			            "Entity": "concessionária_marca_meta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_imagem"
+			            },
+			            "Object": {
+			              "Role": "concessionária_marca_meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_imagems_have_concessionária_marca_metas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_marca_meta"
+			            },
+			            "Object": {
+			              "Role": "concessionária_imagem"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_marca_metas_have_concessionária_imagems"
+			        }
+			      ]
+			    },
+			    "concessionária_loja_has_concessionária_pais_meta": {
+			      "Binding": {
+			        "ConceptualEntity": "concessionária lojas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "concessionária_loja": {
+			          "Target": {
+			            "Entity": "concessionária_loja"
+			          }
+			        },
+			        "concessionária_pais_meta": {
+			          "Target": {
+			            "Entity": "concessionária_pais_meta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_loja"
+			            },
+			            "Object": {
+			              "Role": "concessionária_pais_meta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_loja_have_concessionária_pais_metas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "concessionária_pais_meta"
+			            },
+			            "Object": {
+			              "Role": "concessionária_loja"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "concessionária_pais_metas_have_concessionária_loja"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

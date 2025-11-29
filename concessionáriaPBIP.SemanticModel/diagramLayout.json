@@ -1,0 +1,99 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 528
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 499,
+            "y": 1130.60546875
+          },
+          "nodeIndex": "concessionária carros",
+          "nodeLineageTag": "d622f8d8-5eab-43c8-a9b6-bbbe46bb5b20",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 121,
+            "y": 972.10546875
+          },
+          "nodeIndex": "concessionária imagem",
+          "nodeLineageTag": "eed0ff74-d492-4782-8899-76581c423a25",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 842,
+            "y": 948.35546875
+          },
+          "nodeIndex": "concessionária lojas",
+          "nodeLineageTag": "1bac7687-ce48-44c9-a6fe-45b2ee239ffd",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 693,
+            "y": 623.04296875
+          },
+          "nodeIndex": "concessionária pais_meta",
+          "nodeLineageTag": "12e91f76-f536-4473-973a-2b35daa729e5",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 323,
+            "y": 707.76171875
+          },
+          "nodeIndex": "concessionária marca_meta",
+          "nodeLineageTag": "8916c673-e798-421c-9253-f18fb5f09858",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 990,
+            "y": 527.66796875
+          },
+          "nodeIndex": "medidas",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas as tabelas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas as tabelas",
+  "defaultDiagram": "Todas as tabelas"
+}

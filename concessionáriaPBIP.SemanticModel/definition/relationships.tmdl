@@ -1,0 +1,20 @@
+relationship 485e277b-d8d3-2f6a-50ef-b5273587e66c
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'concessionária carros'.marca
+	toColumn: 'concessionária imagem'.marca
+
+relationship 17ee3abc-21d8-28e3-f6e7-30aadd0909d6
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'concessionária lojas'.pais_venda
+	toColumn: 'concessionária pais_meta'.pais
+
+relationship 4b199f3d-401a-3529-4add-06c4a072cd2c
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'concessionária carros'.id_carros
+	toColumn: 'concessionária lojas'.id_carros
+
+relationship 7926a995-c716-9c90-47df-a68f2e493272
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'concessionária imagem'.marca
+	toColumn: 'concessionária marca_meta'.marca
+

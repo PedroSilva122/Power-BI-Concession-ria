@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "e3fa57f7853e16839abc",
+  "displayName": "Página 2",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "pageBinding": {
+    "name": "77fc9fae11d657835215",
+    "type": "Default",
+    "parameters": []
+  },
+  "objects": {
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0D0C0C'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "39a79ab0b461b340e99e",
+      "target": "7a4c48aae20060c6bb7c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "39a79ab0b461b340e99e",
+      "target": "bd40b7649464727d5610",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a83c2f988a2332a9a7d9",
+      "target": "7a4c48aae20060c6bb7c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a83c2f988a2332a9a7d9",
+      "target": "1a87424521c1a0da4c9d",
+      "type": "NoFilter"
+    },
+    {
+      "source": "39a79ab0b461b340e99e",
+      "target": "1a87424521c1a0da4c9d",
+      "type": "NoFilter"
+    }
+  ]
+}

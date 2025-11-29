@@ -1,0 +1,76 @@
+table 'concessionária carros'
+	lineageTag: d622f8d8-5eab-43c8-a9b6-bbbe46bb5b20
+
+	column id_carros
+		dataType: int64
+		formatString: 0
+		lineageTag: ea340535-ee1c-478f-85c5-a4a09704608b
+		summarizeBy: none
+		sourceColumn: id_carros
+
+		annotation SummarizationSetBy = Automatic
+
+	column marca
+		dataType: string
+		lineageTag: 6bde1b2a-1f3d-4d17-b415-8fdeaaceecc6
+		summarizeBy: none
+		sourceColumn: marca
+
+		annotation SummarizationSetBy = Automatic
+
+	column pais_origem
+		dataType: string
+		lineageTag: f84110d2-cb99-43e9-83e7-abbac7620822
+		summarizeBy: none
+		sourceColumn: pais_origem
+
+		annotation SummarizationSetBy = Automatic
+
+	column modelo
+		dataType: string
+		lineageTag: d0bbe7b1-683e-4ed1-bbdb-77a549670506
+		summarizeBy: none
+		sourceColumn: modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	column ano_producao
+		dataType: string
+		lineageTag: dfabfa45-5f16-4a54-b415-2fdc594ab66c
+		summarizeBy: none
+		sourceColumn: ano_producao
+
+		annotation SummarizationSetBy = Automatic
+
+	column cilindrada
+		dataType: string
+		lineageTag: d5dbda70-ec55-4493-99d1-84910c5ac59a
+		summarizeBy: none
+		sourceColumn: cilindrada
+
+		annotation SummarizationSetBy = Automatic
+
+	column combustivel
+		dataType: string
+		lineageTag: 169f9029-f9cc-4ee1-b2ee-f40113abb8a5
+		summarizeBy: none
+		sourceColumn: combustivel
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'concessionária carros' = m
+		mode: import
+		source =
+				let
+				    Fonte = MySQL.Database("localhost", "concessionária", [ReturnSingleDatabase=true]),
+				    concessionária_carros = Fonte{[Schema="concessionária",Item="carros"]}[Data],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(concessionária_carros,{{"ano_producao", type date}}),
+				    #"Ano Extraído" = Table.TransformColumns(#"Tipo Alterado",{{"ano_producao", Date.Year, Int64.Type}}),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Ano Extraído",{{"ano_producao", type text}, {"cilindrada", type text}})
+				in
+				    #"Tipo Alterado1"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

@@ -1,0 +1,38 @@
+table 'concessionária marca_meta'
+	lineageTag: 8916c673-e798-421c-9253-f18fb5f09858
+
+	column ID_marca_meta
+		dataType: int64
+		formatString: 0
+		lineageTag: 91c85958-7a93-4213-8c8e-9f54017046cd
+		summarizeBy: none
+		sourceColumn: ID_marca_meta
+
+		annotation SummarizationSetBy = Automatic
+
+	column marca
+		dataType: string
+		lineageTag: dc91e72f-89bf-42e0-8258-2427e0f7463d
+		summarizeBy: none
+		sourceColumn: marca
+
+		annotation SummarizationSetBy = Automatic
+
+	column meta
+		dataType: double
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: fc896c54-565b-4eff-af52-6ae2b29ff54e
+		summarizeBy: none
+		sourceColumn: meta
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'concessionária marca_meta' = m
+		mode: import
+		source =
+				let
+				    Fonte = MySQL.Database("localhost", "concessionária", [ReturnSingleDatabase=true]),
+				    concessionária_marca_meta = Fonte{[Schema="concessionária",Item="marca_meta"]}[Data]
+				in
+				    concessionária_marca_meta
+

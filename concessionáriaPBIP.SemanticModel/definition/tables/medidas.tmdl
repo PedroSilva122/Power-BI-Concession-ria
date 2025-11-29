@@ -1,0 +1,53 @@
+table medidas
+	lineageTag: 7b90263e-2893-4bb1-9e4f-2a2c13895050
+
+	measure 'Total de pais' = SUM('concessionária lojas'[valor])
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 34ec0623-acac-4c0d-91a7-dc169c8b84b5
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-US"}
+
+	measure '%  de total por meta' = DIVIDE('medidas'[Total de pais] - 'medidas'[media_de_pais], 'medidas'[media_de_pais])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: c2d3bff9-b6b1-4068-992b-30c49424ab93
+
+	measure 'Media de meta_marca' = AVERAGE('concessionária marca_meta'[meta])
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 0f59853e-0832-4547-9eef-5533344ab118
+
+	measure '% total de valor por meta_marca' = DIVIDE('medidas'[Total de pais] - 'medidas'[Media de meta_marca], 'medidas'[Media de meta_marca])
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: a0925d4d-61e4-4a7b-be16-1ffe9cb4663e
+
+	measure media_de_pais = AVERAGE('concessionária pais_meta'[meta])
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 74e11b9b-7901-46c8-96fc-9927b3ec25b5
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-US"}
+
+	measure Cores = IF('medidas'[Total de pais] < 'medidas'[media_de_pais], "Red", "Green")
+		lineageTag: 09509b4a-b6a0-42d5-b9f3-4f70651264b5
+
+	measure '% de valor constituido no total' = DIVIDE('medidas'[Total de pais], 'medidas'[media_de_pais], 0)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 66f23e8e-195d-493d-8de5-6167a320fd3c
+
+	measure '% de restante pro total' = DIVIDE(SUM('concessionária pais_meta'[meta])- 'medidas'[Total de pais], SUM('concessionária pais_meta'[meta]))
+		formatString: #,0.00%;-#,0.00%;#,0.00%
+		lineageTag: d66f45a5-0b71-45c8-b003-fc28d332e191
+
+	column Column
+		formatString: 0
+		lineageTag: 9498ff78-2b24-4634-b801-02861f3634b7
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition medidas = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = e4af46eb64804952bb3c174af6877caa
+

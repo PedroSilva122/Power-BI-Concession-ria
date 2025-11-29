@@ -1,0 +1,63 @@
+table 'concessionária lojas'
+	lineageTag: 1bac7687-ce48-44c9-a6fe-45b2ee239ffd
+
+	column id_loja
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f70b635-2f4c-452d-8b58-80391914dd77
+		summarizeBy: sum
+		sourceColumn: id_loja
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_carros
+		dataType: int64
+		formatString: 0
+		lineageTag: 652ab6de-a22e-4140-837a-48ee14a41333
+		summarizeBy: none
+		sourceColumn: id_carros
+
+		annotation SummarizationSetBy = Automatic
+
+	column modelo
+		dataType: string
+		lineageTag: 6aee509a-f500-43ac-96e6-158febded144
+		summarizeBy: none
+		sourceColumn: modelo
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor
+		dataType: double
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: d82044c3-b033-43b6-9a3e-b59abeda6916
+		summarizeBy: sum
+		sourceColumn: valor
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-US"}
+
+	column pais_venda
+		dataType: string
+		lineageTag: 53c39f0a-7761-4537-ade0-667a5b5f1a3e
+		summarizeBy: none
+		sourceColumn: pais_venda
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'concessionária lojas' = m
+		mode: import
+		source =
+				let
+				    Fonte = MySQL.Database("localhost", "concessionária", [ReturnSingleDatabase=true]),
+				    concessionária_lojas = Fonte{[Schema="concessionária",Item="lojas"]}[Data],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(concessionária_lojas,{{"valor", type number}}),
+				    #"Tipo Alterado com Localidade" = Table.TransformColumnTypes(#"Tipo Alterado", {{"pais_venda", type text}}, "pt-BR")
+				in
+				    #"Tipo Alterado com Localidade"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
